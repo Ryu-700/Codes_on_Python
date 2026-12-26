@@ -3,7 +3,7 @@ print("===LA MANCHA DE METROPOLIS===")
 vida = 100
 objetivo = "Proteger_Metropolis"
 crush = "Emily_Lois_Lane"
-ex = "hadasssa_Lana_Lang"
+ex = "fantasma_del_pasado_Lana_Lang"
 
 while True:
     misiones = input("\n1.Proteger Metropolis desde las sombras,2.Buscar a Emily_Lois_Lane antes de que te olvide,3.Derrotar a Zod,  que quiere apoderarse del mundo con los kandorianos,4.Dejar el pasado atras y el fantasma de ella:")
