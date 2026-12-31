@@ -7,7 +7,7 @@ ex = "fantasma_del_pasado_Lana_Lang"
 
 misiones = {
     "1": "Proteger a Metropolis desde las sombras siendo el mejor, la Mancha",
-    "2": "Buscar a la cajera de Sigo_Lois_Lane",
+    "2": "Buscar a Emily_Lois_Lane",
     "3": "Derrotar a Zod y a los Kandorianos, que quiere apoderarse del mundo",
     "4": "La mision mas importante de todas, bueno, es un dilema, pero tampoco es tanto dilema, solo que es complicado, pero solo hay que dejarla ir y el pasado tambien, y enfocarme en mi"
 }
