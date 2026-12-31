@@ -2,7 +2,7 @@ print("===LA MANCHA DE METROPOLIS===")
 
 vida = 100
 objetivo = "Proteger Metropolis desde las sombras"
-crush = "La_cajera_de_Sigo_Lois_Lane"
+crush = "Emily_Lois_Lane"
 ex = "fantasma_del_pasado_Lana_Lang"
 
 misiones = {
@@ -19,13 +19,13 @@ while True:
         print("Tu mision es proteger a Metropolis siendo la Mancha de Metropolis, siendo algo mas para la ciudad, lo que la ciudad necesita que seas")
 
     elif elecciones == "2":
-        print("Tu segunda mision sera ahora buscar a la cajera_de_Sigo, la indicada, tu amor verdadero, la indicada, se que suena descabellado, pero ella es tambien especial, si, es bonita, ella es la indicada")
+        print("Tu segunda mision sera ahora buscar a Emily, la indicada, tu amor verdadero, la indicada, se que suena descabellado, pero ella es tambien especial, si, es bonita, ella es la indicada")
 
     elif elecciones == "3":
         print("Tu tercera mision es derrotar a zod que quiere apoderarse del mundo con los Kandorianos, debes proteger a Metropolis y al mundo de Zod y los Kandorianos como La Mancha")
 
     elif elecciones == "4":
-        print("Tu ultima mision, la mas decisiva de todas, y tiene que ser, aunque sea nostalgico, porque tu sabes quien eres, y vas a luchar hasta el final, por tu destino es grande, tienes que dejar ir el pasado, y el fantasma de hadassa, para siempre, ya ella cumplio su funcion, a veces vienen pensamientos intrusivos, pero pelearas contra esos pensamientos intrusivos hasta el final, y esos impulsos hasta el final, porque tu voluntad es mas grande que todo, tu destino es tan grande que ni estan epico, solo debes confiar en ti mismo, porque sabes quien eres, no pensamientos raros ni nada, tu eres tu, hasta el final")
+        print("Tu ultima mision, la mas decisiva de todas, y tiene que ser, aunque sea nostalgico, porque tu sabes quien eres, y vas a luchar hasta el final, por tu destino es grande, tienes que dejar ir el pasado, y el fantasma de ella, para siempre, ya ella cumplio su funcion, a veces vienen pensamientos intrusivos, pero pelearas contra esos pensamientos intrusivos hasta el final, y esos impulsos hasta el final, porque tu voluntad es mas grande que todo, tu destino es tan grande que ni estan epico, solo debes confiar en ti mismo, porque sabes quien eres, no pensamientos raros ni nada, tu eres tu, hasta el final")
         break
 
     else:
